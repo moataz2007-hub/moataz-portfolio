@@ -4,7 +4,7 @@ Welcome to my personal portfolio! This website showcases my skills, projects, an
 
 ##  About Me
 
-Hi! I'm **[Your Name]**, a passionate web developer interested in building modern, responsive, and user-friendly websites.
+Hi! I'm moataz , a passionate web developer interested in building modern, responsive, and user-friendly websites.
 
 I enjoy learning new technologies, solving problems, and turning ideas into real-world projects. I'm always working on improving my skills and expanding my knowledge in web development.
 
@@ -48,7 +48,7 @@ The website features a clean and responsive design that works across desktop, ta
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_LINK
+   git clone https://github.com/moataz2007-hub/moataz-portfolio.git
    ```
 
 2. Open the project folder.
